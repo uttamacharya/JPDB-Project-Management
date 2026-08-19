@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://login2explore.com/jpdb/resources/js/0.0.4/jpdb-commons.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Project Management Form</h1>
+
+        <form id="projectForm">
+
+            <div class="form-group">
+                <label for="projectId">Project ID</label>
+                <input type="text" id="projectId" name="projectId" autofocus>
+            </div>
+
+            <div class="form-group">
+                <label for="projectName">Project Name</label>
+                <input type="text" id="projectName" name="projectName" disabled>
+            </div>
+
+            <div class="form-group">
+                <label for="assignedTo">Assigned To</label>
+                <input type="text" id="assignedTo" name="assignedTo" disabled>
+            </div>
+
+            <div class="form-group">
+                <label for="assignmentDate">Assignment Date</label>
+                <input type="date" id="assignmentDate" name="assignmentDate" disabled>
+            </div>
+
+            <div class="form-group">
+                <label for="deadline">Deadline</label>
+                <input type="date" id="deadline" name="deadline" disabled>
+            </div>
+
+            <div class="buttons">
+                <button type="button" id="saveBtn" disabled>Save</button>
+                <button type="button" id="updateBtn" disabled>Update</button>
+                <button type="button" id="resetBtn">Reset</button>
+            </div>
+
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
